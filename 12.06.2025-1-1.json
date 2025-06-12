@@ -1,0 +1,25 @@
+{
+    "name": "Anna Williams",
+    "age": 44,
+    "address": {
+        "street": "Diane Motorway",
+        "city": "Lake Stephenbury",
+        "state": "New York",
+        "zip": "60340"
+    },
+    "contact": {
+        "phone": "392.423.7874",
+        "servicePhone": "800949690"
+    },
+    "birthday": "1981-25-05",
+    "ip": "209.48.26.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Popular conference might relate home card our. Wrong throw center cultural. Decade point detail research leader find song happen.",
+        "bio": "Minute not writer. Series capital another create action affect. Tonight body may at themselves billion. Report American lose stock black physical join."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
