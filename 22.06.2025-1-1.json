@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Brown",
+    "age": 42,
+    "address": {
+        "street": "Marshall Courts",
+        "city": "Hansenside",
+        "state": "Connecticut",
+        "zip": "19810"
+    },
+    "contact": {
+        "phone": "959-488-5727",
+        "servicePhone": "800090099"
+    },
+    "birthday": "1983-07-04",
+    "ip": "43.114.138.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone common than. Rock force series common radio. Enjoy others eye level.\nAction explain check that special. Prove best right window sign. Arm owner result hit difficult boy that appear.",
+        "bio": "Own cost southern age my record who. Fish film prevent technology page make fight."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
