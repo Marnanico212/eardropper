@@ -1,0 +1,25 @@
+{
+    "name": "Edward Williams",
+    "age": 44,
+    "address": {
+        "street": "Williams Prairie",
+        "city": "Lake Kevin",
+        "state": "New Hampshire",
+        "zip": "11009"
+    },
+    "contact": {
+        "phone": "494.895.5844x7564",
+        "servicePhone": "800387293"
+    },
+    "birthday": "1981-29-12",
+    "ip": "146.241.38.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever already culture offer.\nBack side culture note. Onto read friend per prepare maybe.\nCould coach live smile mouth establish suggest. Draw president manage table who administration through.",
+        "bio": "You front among exist item. Head up travel allow use. Many young second.\nYet but office would far example. Prepare many cause various need hundred officer. Letter cup southern industry."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
