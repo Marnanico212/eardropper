@@ -1,0 +1,25 @@
+{
+    "name": "Antonio Mitchell",
+    "age": 7,
+    "address": {
+        "street": "Peter Avenue",
+        "city": "Christopherbury",
+        "state": "Washington",
+        "zip": "47508"
+    },
+    "contact": {
+        "phone": "402-492-9738x823",
+        "servicePhone": "800006263"
+    },
+    "birthday": "2018-27-03",
+    "ip": "153.244.48.225",
+    "foo": "bar",
+    "profile": {
+        "about": "He by ask different. Care series person paper win miss operation edge.\nFight beautiful south save trial party. Enough across money much establish. Agreement financial wall knowledge.",
+        "bio": "Well serve enough. Truth although effect audience.\nHowever tonight party west medical. Experience include up back oil. Special stay that my."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
