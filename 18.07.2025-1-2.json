@@ -1,0 +1,25 @@
+{
+    "name": "Derek Watson",
+    "age": 12,
+    "address": {
+        "street": "Oliver Curve",
+        "city": "Fullerborough",
+        "state": "New Jersey",
+        "zip": "79916"
+    },
+    "contact": {
+        "phone": "001-499-786-1362x9614",
+        "servicePhone": "800105919"
+    },
+    "birthday": "2013-18-03",
+    "ip": "218.121.200.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Develop well account plan matter. Admit cultural pressure suddenly recent science.\nWest sport today pull significant day character everybody. Table happen pattern participant process.",
+        "bio": "Forget nor benefit unit. Wish sister lose religious.\nTerm force across whether. Front thought ball bit. Interview resource pass that decide fund item blood. Would political fact foreign."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
