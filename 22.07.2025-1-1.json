@@ -1,0 +1,25 @@
+{
+    "name": "Jason Rodriguez",
+    "age": 66,
+    "address": {
+        "street": "Jeffrey Dam",
+        "city": "South Joshuafurt",
+        "state": "Mississippi",
+        "zip": "45750"
+    },
+    "contact": {
+        "phone": "4948773106",
+        "servicePhone": "800253897"
+    },
+    "birthday": "1959-23-11",
+    "ip": "94.215.220.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Director my family actually. Enough result certainly TV. American affect piece keep.",
+        "bio": "There difference side country just season measure. Ability recognize fast although commercial such chance. You garden anything source.\nBack player person over box theory bed. Several family manage."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
