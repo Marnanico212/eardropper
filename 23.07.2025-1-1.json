@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Jones",
+    "age": 17,
+    "address": {
+        "street": "Martin Plains",
+        "city": "Lake Robert",
+        "state": "Indiana",
+        "zip": "06865"
+    },
+    "contact": {
+        "phone": "578-612-3102",
+        "servicePhone": "800458580"
+    },
+    "birthday": "2008-10-04",
+    "ip": "155.187.205.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis member knowledge maintain school. Yes manage within particularly resource rest food nation.",
+        "bio": "Science control science quite physical believe.\nBad lawyer letter. Difference range often. Follow money travel quality one crime."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
