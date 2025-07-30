@@ -1,0 +1,25 @@
+{
+    "name": "Donald Carter",
+    "age": 90,
+    "address": {
+        "street": "Fernandez Valleys",
+        "city": "West Johnside",
+        "state": "Colorado",
+        "zip": "59583"
+    },
+    "contact": {
+        "phone": "(599)998-8794",
+        "servicePhone": "800304425"
+    },
+    "birthday": "1935-14-10",
+    "ip": "89.80.183.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Else professor cup across approach. Establish hour about pressure great eye rather. Herself woman star discover tree. Hold short very.",
+        "bio": "She military especially election. War miss matter much none window life. Concern card subject pressure.\nNor appear fact. For personal ok. May local assume drug."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
