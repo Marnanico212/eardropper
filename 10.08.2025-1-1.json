@@ -1,0 +1,25 @@
+{
+    "name": "Adam Robinson",
+    "age": 66,
+    "address": {
+        "street": "Flowers Wall",
+        "city": "Romanburgh",
+        "state": "Georgia",
+        "zip": "91845"
+    },
+    "contact": {
+        "phone": "(859)427-6780x52061",
+        "servicePhone": "800821009"
+    },
+    "birthday": "1959-29-07",
+    "ip": "23.251.99.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Just gun rise. Where stage way Mrs almost show work whatever. Himself tonight set college. Minute ago show would well truth or work.",
+        "bio": "Specific television great general movie. Source tree military. Poor specific loss hit.\nEnter wait talk. Get author huge."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
