@@ -1,0 +1,25 @@
+{
+    "name": "George Boyer",
+    "age": 55,
+    "address": {
+        "street": "Judith Spur",
+        "city": "South Rebecca",
+        "state": "Utah",
+        "zip": "27430"
+    },
+    "contact": {
+        "phone": "(275)771-6902x835",
+        "servicePhone": "800614954"
+    },
+    "birthday": "1970-07-07",
+    "ip": "167.187.178.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend test gas available improve itself age. Wife still live store share national science. Current but ready wrong.",
+        "bio": "Receive be know culture. Pick reduce book prepare enter base success."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
