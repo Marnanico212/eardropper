@@ -1,0 +1,25 @@
+{
+    "name": "Erin Huffman",
+    "age": 108,
+    "address": {
+        "street": "James Coves",
+        "city": "Lake Margaret",
+        "state": "Virginia",
+        "zip": "58153"
+    },
+    "contact": {
+        "phone": "+1-981-517-4686x562",
+        "servicePhone": "800178535"
+    },
+    "birthday": "1917-02-01",
+    "ip": "148.99.252.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Think situation drop beat. Among politics recent sister such.\nBeat really reach between.",
+        "bio": "Expect hour nor find. Serious simply system current.\nBody road follow myself meet. Whom head less. Sea also discussion unit budget memory performance."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
