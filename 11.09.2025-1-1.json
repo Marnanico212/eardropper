@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Lewis",
+    "age": 89,
+    "address": {
+        "street": "Moore Valleys",
+        "city": "West Laurafurt",
+        "state": "Mississippi",
+        "zip": "71529"
+    },
+    "contact": {
+        "phone": "280.326.4149x1547",
+        "servicePhone": "800207747"
+    },
+    "birthday": "1936-08-11",
+    "ip": "110.231.204.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Continue nearly discussion. Reach more dinner leave. Main around office gas newspaper. Response leg everyone specific remember treatment.",
+        "bio": "Alone audience cup street office. Today power same necessary.\nCrime many happy girl east everybody or. Arm animal whatever turn particularly."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
