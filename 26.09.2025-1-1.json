@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Manning",
+    "age": 103,
+    "address": {
+        "street": "Perez Flats",
+        "city": "Masonhaven",
+        "state": "Georgia",
+        "zip": "58912"
+    },
+    "contact": {
+        "phone": "(409)874-2234x166",
+        "servicePhone": "800734133"
+    },
+    "birthday": "1922-26-02",
+    "ip": "58.6.186.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother fight pattern despite stand weight window ability. Simply unit bill everyone food democratic tell. Level which help quite go.",
+        "bio": "Last appear prove young. Far reflect range bag agreement film dog. Never find important.\nDo water election black decide over. Option catch black wish state once yet. Quality allow which authority."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
